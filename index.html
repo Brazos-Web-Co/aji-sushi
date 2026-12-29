@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aji Sushi | College Station, TX</title>
+<meta name="description" content="Aji Sushi in College Station, Texas. Dine in or take away. Sushi rolls, nigiri, sashimi, and more on Texas Ave S.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F6F4EC">
+<style>@font-face{font-family:'Shippori Mincho';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/ShipporiMincho-400.woff2') format('woff2');}
+@font-face{font-family:'Shippori Mincho';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/ShipporiMincho-500.woff2') format('woff2');}
+@font-face{font-family:'Shippori Mincho';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/ShipporiMincho-600.woff2') format('woff2');}
+@font-face{font-family:'Shippori Mincho';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/ShipporiMincho-700.woff2') format('woff2');}
+@font-face{font-family:'Zen Kaku Gothic New';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/ZenKakuGothicNew-400.woff2') format('woff2');}
+@font-face{font-family:'Zen Kaku Gothic New';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/ZenKakuGothicNew-500.woff2') format('woff2');}
+@font-face{font-family:'Zen Kaku Gothic New';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/ZenKakuGothicNew-700.woff2') format('woff2');}
+
+:root{
+ --washi:#F6F4EC; --paper:#FBFAF5; --indigo:#1A1A1A; --indigo-deep:#0F0F0F;
+ --ink:#1A1A1A; --muted:#5A5A5A; --salmon:#C8102E; --salmon-light:#F8E6E8;
+ --rust:#8B1A1A; --pale:#EDEDED; --line:#C8C7BB; --control:#6B6B6B;
+ --serif:'Shippori Mincho',serif; --sans:'Zen Kaku Gothic New',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--washi);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:4px}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4,p,ul,ol,figure,address{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--indigo);letter-spacing:-.025em}
+ul,ol{padding:0;list-style:none}
+address{font-style:normal}
+.skip{position:absolute;left:12px;top:-100px;z-index:100;background:var(--indigo);color:var(--paper);padding:12px 16px}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.frame{margin:0 16px;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.pad{padding-left:20px;padding-right:20px}
+.header{border-bottom:1px solid var(--line)}
+.header-top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:76px;padding:12px 16px}
+.brand{display:flex;align-items:center;min-height:44px}
+.brand img{width:154px;height:auto}
+.header-call{font-size:13px;font-weight:500;display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;white-space:nowrap}
+.nav{display:flex;border-top:1px solid var(--line)}
+.nav a{flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;text-decoration:none;font-size:13px;font-weight:500}
+.nav a+a{border-left:1px solid var(--line)}
+.header-order{display:none}
+.eyebrow{font-size:12px;line-height:1.5;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--rust)}
+.hero{display:grid;grid-template-columns:1fr;border-bottom:1px solid var(--line)}
+.hero-copy{padding:40px 20px 36px}
+h1{font-size:58px;line-height:1.04;margin:20px 0 24px;letter-spacing:-.045em}
+h1 em{font-style:normal;display:inline-block;position:relative;z-index:0}
+h1 em::after{content:"";position:absolute;z-index:-1;left:-3px;right:-3px;bottom:.06em;height:.18em;background:var(--salmon)}
+.hero-copy h1{isolation:isolate}
+.lead{font-size:16px;line-height:1.75;max-width:430px;color:var(--ink)}
+.actions{display:flex;flex-direction:column;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:50px;padding:12px 22px;border:1px solid var(--indigo);border-radius:0;text-decoration:none;font-size:14px;font-weight:500;line-height:1.3;text-align:center;cursor:pointer;transition:background .15s,color .15s}
+.btn.primary{background:var(--indigo);color:var(--paper)}
+.btn.primary:hover{background:var(--indigo-deep);border-color:var(--indigo-deep)}
+.btn.secondary{background:transparent;color:var(--indigo)}
+.btn.secondary:hover{background:var(--pale)}
+.btn.salmon{background:var(--salmon);border-color:var(--salmon);color:var(--indigo-deep)}
+.btn.salmon:hover{background:#F5CDBB}
+.actions .secondary-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hero-photo{position:relative;border-top:1px solid var(--line);margin:0}
+.hero-photo img{width:100%;height:390px;object-fit:cover;object-position:center 58%}
+figcaption{font-size:12px;line-height:1.5;color:var(--muted)}
+.hero-photo figcaption{padding:12px 20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}
+.hero-side{display:none}
+.quick{display:grid;grid-template-columns:1fr 1fr;background:var(--pale);border-bottom:1px solid var(--line)}
+.quick>div{padding:22px 16px;min-width:0}
+.quick>div:first-child{grid-column:1/-1;border-bottom:1px solid #B9C1CD}
+.quick>div:nth-child(2){border-right:1px solid #B9C1CD}
+.label{display:block;font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--indigo);margin-bottom:8px;line-height:1.5}
+.quick p,.quick address{font-size:14px;line-height:1.55}
+.quick a{text-decoration:none}
+.quick a:hover{text-decoration:underline}
+.quick .sub{color:var(--muted);font-size:12px;margin-top:5px}
+.section{padding-top:72px;padding-bottom:72px}
+.section-head{display:grid;gap:16px;margin-bottom:32px}
+.index{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rust);font-weight:500;line-height:1.5}
+.index span{font-family:var(--serif);letter-spacing:.04em;font-size:14px}
+.index:after{content:"";height:1px;background:var(--line);flex:1}
+h2{font-size:36px;line-height:1.18}
+.section-head>p:last-child:not(.index){color:var(--muted);font-size:15px;max-width:480px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.tile{background:var(--paper);min-width:0}
+.tile img{width:100%;height:100%;object-fit:cover}
+.tile .media{aspect-ratio:1/1;overflow:hidden}
+.tile:first-child{grid-column:1/-1}
+.tile:first-child .media{aspect-ratio:1.25/1}
+.tile:last-child{grid-column:1/-1}
+.tile:last-child .media{aspect-ratio:1.4/1}
+.tile figcaption{padding:12px 12px 14px;border-top:1px solid var(--line)}
+.tile figcaption strong{display:block;font-family:var(--serif);font-size:16px;font-weight:500;color:var(--indigo);line-height:1.4}
+.tile figcaption span{display:block;margin-top:4px;font-size:12px}
+.menu{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);margin-bottom:36px;background:var(--washi)}
+.tabs button{appearance:none;border:0;background:transparent;min-height:52px;padding:10px 12px;text-align:left;font-size:14px;font-weight:500;cursor:pointer;border-bottom:1px solid var(--line)}
+.tabs button:nth-child(odd){border-right:1px solid var(--line)}
+.tabs button:nth-last-child(-n+2){border-bottom:0}
+.tabs button[aria-selected="true"]{background:var(--indigo);color:var(--paper)}
+.tabs button:focus-visible{outline-offset:-4px;outline-color:var(--rust)}
+.tabs button[aria-selected="true"]:focus-visible{outline-color:var(--salmon)}
+.menu-panel[hidden]{display:none}
+.menu-groups{display:grid;gap:44px}
+.menu-group h3{font-size:26px;line-height:1.3;padding-bottom:14px;border-bottom:1px solid var(--indigo)}
+.group-note{font-size:13px;color:var(--muted);padding:12px 0;border-bottom:1px solid var(--line)}
+.dish{padding:18px 0;border-bottom:1px solid var(--line)}
+.dish-line{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline}
+.dish h4{font-family:var(--serif);font-size:18px;font-weight:500;line-height:1.4;color:var(--ink);letter-spacing:0}
+.price{font-size:15px;font-weight:500;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--indigo)}
+.dish p{font-size:14px;line-height:1.65;color:var(--muted);margin-top:6px}
+.tag{display:inline-block;font-size:11px;line-height:1.5;font-weight:500;letter-spacing:.04em;background:var(--salmon-light);color:#703322;padding:2px 7px;margin-top:7px}
+.markers{display:inline-block;color:var(--muted);font-family:var(--sans);font-size:12px;font-weight:400;margin-left:3px}
+.menu-notes{margin-top:32px;font-size:13px;color:var(--muted);display:grid;gap:8px}
+.menu-footer{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+.full-menu{margin-top:32px;border:1px solid var(--line)}
+.full-menu>summary{cursor:pointer;padding:16px 18px;font-weight:500;font-size:14px;color:var(--indigo);min-height:52px}
+.full-menu-inner{padding:0 16px 24px;display:grid;gap:36px}
+.happy{display:grid;background:var(--salmon);border-bottom:1px solid var(--line)}
+.happy-copy{padding:48px 20px 32px}
+.happy .index{color:#703322}
+.happy .index:after{background:#B98773}
+.happy h2{margin:20px 0 18px;color:var(--indigo-deep)}
+.happy p{font-size:15px;line-height:1.7;color:var(--indigo-deep);max-width:480px}
+.happy-list{padding:8px 20px 40px}
+.happy-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;border-top:1px solid #B98773;padding:16px 0;color:var(--indigo-deep)}
+.happy-row:last-child{border-bottom:1px solid #B98773}
+.happy-row strong{font-family:var(--serif);font-size:18px;font-weight:500;display:block;line-height:1.4}
+.happy-row small{display:block;font-size:12px;line-height:1.5;margin-top:3px}
+.happy-row .price{color:var(--indigo-deep);font-size:20px}
+.about{display:grid;gap:32px}
+.about-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 55%;border:1px solid var(--line)}
+.about .index{margin-bottom:24px}
+blockquote{margin:0;font-family:var(--serif);font-size:30px;line-height:1.35;color:var(--indigo);letter-spacing:-.02em}
+.about-copy>p{margin-top:22px;color:var(--muted);font-size:15px;max-width:520px}
+.text-link{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:14px;font-weight:500;color:var(--indigo);text-decoration:underline;text-underline-offset:5px}
+.about-copy .text-link{margin-top:12px}
+.visit{border-top:1px solid var(--line)}
+.visit-grid{display:grid;border:1px solid var(--line);background:var(--paper)}
+.visit-block{padding:24px 18px}
+.visit-block+ .visit-block{border-top:1px solid var(--line)}
+.visit h3{font-size:24px;line-height:1.3;margin-bottom:16px}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.5}
+caption{text-align:left;font-weight:500;color:var(--indigo);padding-bottom:10px;font-size:13px}
+th,td{padding:12px 0;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;font-weight:400}
+th{padding-right:12px}
+td{text-align:right;font-variant-numeric:tabular-nums}
+.notice{background:var(--salmon-light);padding:16px;margin-top:20px;font-size:13px;line-height:1.65;color:var(--ink)}
+.notice strong{display:block;color:var(--indigo-deep);font-weight:700;margin-bottom:4px}
+.visit address{font-size:16px;line-height:1.7;margin-bottom:12px}
+.visit .contact{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.visit .actions{margin-top:20px}
+.map{position:relative;min-width:0}
+.map>a{display:block;height:100%}
+.map iframe{display:block;width:100%;height:290px;border:0;background:var(--pale)}
+.map-attr{padding:10px 16px;font-size:11px;color:var(--muted);border-top:1px solid var(--line);background:var(--paper)}
+.order-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.order-grid a{display:block;border-top:1px solid var(--line);padding-top:12px;font-size:14px;color:var(--indigo)}
+.footer{background:var(--indigo);color:var(--paper);padding:40px 20px 28px}
+.footer-name{font-family:var(--serif);font-size:34px;line-height:1.2;margin-bottom:16px}
+.footer p{font-size:13px;line-height:1.7;color:#EEF0F2}
+.footer a{color:var(--paper)}
+.footer-links{display:flex;flex-wrap:wrap;gap:4px 22px;margin:20px 0}
+.footer-links a{display:inline-flex;align-items:center;min-height:44px;font-size:13px}
+.footer-bottom{border-top:1px solid #71839C;padding-top:20px;margin-top:12px}
+.footer-bottom p+p{margin-top:8px}
+.footer :focus-visible{outline-color:var(--salmon)}
+.mobile-bar{display:none}
+
+@media(min-width:768px){
+ .frame{margin:0 32px}
+ .pad{padding-left:32px;padding-right:32px}
+ .header-top{padding:14px 32px}
+ .hero{grid-template-columns:1fr 1fr}
+ .hero-copy{padding:56px 32px;align-self:center}
+ h1{font-size:64px}
+ .hero-photo{border-top:0;border-left:1px solid var(--line);display:flex;flex-direction:column}
+ .hero-photo img{flex:1;height:100%;min-height:460px}
+ .quick{grid-template-columns:repeat(3,1fr)}
+ .quick>div{padding:24px 28px;border:0!important}
+ .quick>div:first-child{grid-column:auto}
+ .quick>div+div{border-left:1px solid #B9C1CD!important}
+ .tiles{grid-template-columns:repeat(4,1fr)}
+ .tile:first-child,.tile:last-child{grid-column:auto}
+ .tile .media,.tile:first-child .media,.tile:last-child .media{aspect-ratio:3/4}
+ .tabs{grid-template-columns:repeat(4,1fr)}
+ .tabs button,.tabs button:nth-child(odd){border-bottom:0;border-right:1px solid var(--line);text-align:center}
+ .tabs button:last-child{border-right:0}
+ .menu-groups{grid-template-columns:1fr 1fr;gap:40px 32px}
+ .happy{grid-template-columns:1fr 1fr;align-items:center}
+ .happy-copy{padding:56px 32px;align-self:stretch;display:flex;flex-direction:column;justify-content:center;border-right:1px solid #B98773}
+ .happy-list{padding:40px 32px}
+ .about{grid-template-columns:1fr 1fr;align-items:center;gap:48px}
+ .about-photo img{aspect-ratio:1/1}
+ .footer{padding:56px 32px 32px}
+}
+
+@media(min-width:1100px){
+ .frame{max-width:1328px;margin:0 auto}
+ .pad{padding-left:48px;padding-right:48px}
+ .header-top{min-height:96px;padding:16px 48px;gap:40px}
+ .brand img{width:192px}
+ .nav{border:0;margin-left:auto;gap:8px}
+ .nav a{padding:0 18px;font-size:14px}
+ .nav a+a{border:0}
+ .nav a:hover{text-decoration:underline}
+ .header-call{padding-left:24px;border-left:1px solid var(--line);font-size:14px}
+ .header-order{display:inline-flex;min-height:46px;padding:10px 20px}
+ .hero{grid-template-columns:minmax(0,6.2fr) minmax(0,5.1fr) 76px;min-height:680px}
+ .hero-copy{padding:72px 64px 64px 48px}
+ h1{font-size:108px;margin:28px 0 32px;line-height:1.02}
+ .lead{font-size:17px;max-width:450px}
+ .actions.hero-actions{flex-direction:row;flex-wrap:wrap;margin-top:36px;gap:12px}
+ .actions.hero-actions .secondary-row{display:flex;gap:12px}
+ .hero-photo img{min-height:0;height:0}
+ .hero-photo figcaption{padding:14px 24px}
+ .hero-side{display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:32px 0;border-left:1px solid var(--line);background:var(--salmon-light);color:var(--indigo)}
+ .hero-side .vertical{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--serif);font-size:20px;letter-spacing:.16em}
+ .hero-side .dot{width:10px;height:10px;border-radius:50%;background:var(--indigo)}
+ .hero-side .num{font-size:12px;letter-spacing:.1em}
+ .quick>div{padding:28px 48px}
+ .quick>div+div{padding-left:36px}
+ .quick p,.quick address{font-size:15px}
+ .section{padding-top:112px;padding-bottom:112px}
+ .section-head{grid-template-columns:1fr 1fr;align-items:end;gap:20px 64px;margin-bottom:48px}
+ .section-head .index{grid-column:1/-1;margin-bottom:12px}
+ h2{font-size:56px;line-height:1.12}
+ .section-head>p:last-child:not(.index){justify-self:end;font-size:16px;max-width:440px}
+ .tiles{grid-template-columns:1.35fr 1fr 1fr 1fr}
+ .tile:first-child .media,.tile .media,.tile:last-child .media{aspect-ratio:auto;height:400px}
+ .tile figcaption{padding:16px 20px 18px}
+ .tile figcaption strong{font-size:20px}
+ .tile figcaption span{font-size:13px}
+ .menu-layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:56px;align-items:start}
+ .tabs{display:flex;flex-direction:column;border:0;border-top:1px solid var(--line);margin:0;background:transparent;position:sticky;top:24px}
+ .tabs button,.tabs button:nth-child(odd){border:0;border-bottom:1px solid var(--line);text-align:left;padding:16px 18px;min-height:60px;font-size:15px}
+ .menu-groups{grid-template-columns:1fr 1fr;gap:48px 40px}
+ .menu-groups .wide{grid-column:1/-1}
+ .wide ul{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+ .menu-notes{margin-top:40px}
+ .menu-footer{flex-direction:row;align-items:center;justify-content:space-between}
+ .full-menu-inner{padding:8px 24px 32px;display:block;columns:2;column-gap:48px}
+ .full-menu-inner .menu-group{break-inside:avoid;margin-bottom:40px}
+ .happy{grid-template-columns:5fr 7fr}
+ .happy-copy{padding:80px 64px 80px 48px}
+ .happy h2{font-size:56px}
+ .happy-list{display:grid;grid-template-columns:1fr 1fr;column-gap:36px;padding:64px 48px;align-self:center}
+ .happy-row{padding:24px 0}
+ .about{gap:96px}
+ .about-photo img{aspect-ratio:1.08/1;object-position:center 50%}
+ blockquote{font-size:44px;line-height:1.28}
+ .about-copy>p{font-size:16px}
+ .visit-grid{grid-template-columns:1.12fr 1fr}
+ .visit-left{display:contents}
+ .visit-hours{grid-column:1;grid-row:1/3}
+ .visit-contact{grid-column:2;grid-row:1;border-top:0;border-left:1px solid var(--line)}
+ .visit-grid .map{grid-column:2;grid-row:2;border-top:1px solid var(--line);border-left:1px solid var(--line);display:flex;flex-direction:column}
+ .map iframe{flex:1;min-height:300px;height:100%}
+ .visit-block{padding:36px}
+ .footer{padding:64px 48px 32px;display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+ .footer-bottom{grid-column:1/-1}
+ .footer-links{justify-content:flex-end;align-content:center;margin:0;grid-column:2;grid-row:1}
+ .footer-brand{grid-column:1;grid-row:1}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{.tabs,.mobile-bar{display:none}.menu-panel[hidden]{display:block}}
+
+/* Mobile header: keep navigation on its own row. */
+@media(max-width:1099px){
+ .header-top{flex-wrap:wrap;padding-bottom:0}
+ .nav{order:3;flex:0 0 calc(100% + 32px);margin:0 -16px}
+}
+@media(min-width:768px) and (max-width:1099px){
+ .nav{flex-basis:calc(100% + 64px);margin:0 -32px}
+}
+.about .about-statement{font-family:var(--serif);font-size:27px;line-height:1.4;color:var(--indigo);margin-top:28px;letter-spacing:-.015em}
+@media(min-width:1100px){.about .about-statement{font-size:34px}}
+
+/* Corrections */
+img{height:auto}
+@media(max-width:1099px){.header .header-order{display:none}}
+.footer p.footer-name{font-size:36px;line-height:1.2;color:#FBFAF5;margin-bottom:16px}
+.footer p.footer-name{font-family:var(--serif)}
+h1 em::after{bottom:-.02em;height:.15em}
+.happy-row:last-child,.happy-row{border-bottom:1px solid #B98773;border-top:0}
+.happy-row:first-child,.happy-row:nth-child(2){border-top:0}
+.happy-list{border-top:0}
+.tag{margin-left:6px;margin-top:0;vertical-align:2px}
+.dish .tag-line{margin-top:6px}
+@media(max-width:767px){
+ .tile:first-child,.tile:last-child{grid-column:auto}
+ .tile .media,.tile:first-child .media,.tile:last-child .media{aspect-ratio:4/5}
+ .tile figcaption{padding:10px 10px 12px}
+ h1{font-size:54px}
+ .hero-copy{padding-top:32px;padding-bottom:32px}
+ .hero-photo img{height:320px}
+ .section{padding-top:60px;padding-bottom:60px}
+ .dish{padding:14px 0}
+}
+@media(min-width:1100px){
+ .hero{min-height:620px}
+ h1{font-size:100px}
+ .hero-copy{padding-top:60px;padding-bottom:56px}
+ h1{margin-top:24px;margin-bottom:28px}
+ .about{gap:80px}
+}
+.about-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+@media(min-width:768px){.about-photo img{aspect-ratio:1/1}}
+@media(min-width:1100px){.about-photo img{aspect-ratio:1.08/1}.hero-photo img{height:0}}
+@media(min-width:768px) and (max-width:1099px){.hero-photo img{height:100%}}
+
+/* Restore explicit image heights overridden by the global reset only where needed */
+@media(max-width:767px){.hero-photo img{height:320px}.map img{height:290px}}
+.tag{margin-left:0;vertical-align:baseline}
+h1 em::after{display:none}
+h1 em{box-shadow:inset 0 -.09em 0 var(--salmon);padding-bottom:.10em}
+.order-grid a{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:10px 0 0;text-decoration:none}
+.order-grid a:hover{text-decoration:underline}
+.map picture{display:block}
+.visit-contact .contact{text-decoration-line:none}
+.visit-contact .contact{text-decoration:underline;text-decoration-color:transparent}
+.visit-contact .contact:hover{text-decoration-color:currentColor}
+.footer-links a{white-space:nowrap}
+.footer-brand a{display:inline-block;padding-top:4px}
+@media(min-width:1100px){
+ .hero-photo img{flex:1 1 0;min-height:0;height:0}
+}
+@media(max-width:1099px){
+ .map>a{display:block;line-height:0}
+ .map picture{display:block;width:100%}
+ .map img{display:block;width:100%;height:auto;aspect-ratio:450/400}
+}
+@media(min-width:768px) and (max-width:1099px){
+ .map img{height:360px;aspect-ratio:auto;object-fit:cover}
+}
+@media(max-width:1099px){
+ .map > a[href]{display:block;height:auto!important;min-height:0;overflow:hidden}
+ .map picture{display:block;width:100%;height:auto}
+ .map picture img{width:100%;height:290px!important;aspect-ratio:auto;object-fit:cover}
+}
+@media(max-width:767px){
+ .hero-actions .secondary-row .btn{padding-left:8px;padding-right:8px;white-space:nowrap}
+}
+
+.footer-logo{width:170px;height:auto;filter:brightness(0) invert(1);margin-bottom:14px}
+.footer-name{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Aji Sushi", "url": "https://brazos-web-co.github.io/aji-sushi/", "telephone": "+1-979-696-1250", "email": "ajisushicstat@gmail.com", "servesCuisine": ["Japanese", "Sushi"], "address": {"@type": "PostalAddress", "streetAddress": "1901 Texas Ave S STE B", "addressLocality": "College Station", "addressRegion": "TX", "postalCode": "77840", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 30.614397, "longitude": -96.316719}, "hasMenu": "https://order.chownow.com/order/24014/locations/35247", "sameAs": ["https://www.facebook.com/ajisushicstx"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "11:00", "closes": "22:00", "validFrom": "2027-01-15"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "11:00", "closes": "15:00", "validFrom": "2026-12-13", "validThrough": "2027-01-14"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "17:00", "closes": "22:00", "validFrom": "2026-12-13", "validThrough": "2027-01-14"}]}</script>
+<noscript><style>.menu-panel[hidden]{display:block}.tabs{display:none}.menu-panel+.menu-panel{margin-top:44px}
+.footer-logo{width:170px;height:auto;filter:brightness(0) invert(1);margin-bottom:14px}
+.footer-name{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="frame">
+<header class="header">
+ <div class="header-top">
+  <a class="brand" href="#top" aria-label="Aji Sushi, home"><img src="assets/aji-logo.png" width="470" height="116" alt="Aji Sushi"></a>
+  <nav class="nav" aria-label="Main"><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#visit">Visit</a></nav>
+  <a class="header-call" href="tel:+19796961250"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6.6 3h3l1.5 4-2 1.5a14 14 0 0 0 6.4 6.4l1.5-2 4 1.5v3A2.5 2.5 0 0 1 18.5 20 15.5 15.5 0 0 1 4 5.5 2.5 2.5 0 0 1 6.6 3Z"/></svg>(979) 696-1250</a>
+  <a class="btn primary header-order" href="https://order.chownow.com/order/24014/locations/35247">Order online</a>
+ </div>
+</header>
+<main id="main">
+<section class="hero" id="top" aria-labelledby="hero-title">
+ <div class="hero-copy">
+  <p class="eyebrow">College Station, Texas</p>
+  <h1 id="hero-title">Eat.<br>Drink.<br><em>Relax.</em></h1>
+  <p class="lead">A locally Aggie owned and operated sushi restaurant on Texas Ave S. Dine in with us or order online for pickup or delivery.</p>
+  <div class="actions hero-actions">
+   <a class="btn primary" href="https://order.chownow.com/order/24014/locations/35247">Order online <span aria-hidden="true">↗</span></a>
+   <div class="secondary-row">
+    <a class="btn secondary" href="#menu">View menu</a>
+    <a class="btn secondary" href="tel:+19796961250">Call us</a>
+   </div>
+  </div>
+ </div>
+ <figure class="hero-photo">
+  <img src="assets/roll-closeup.jpg" width="1080" height="1440" alt="Sushi rolls topped with fish and sauces on a long plate at Aji Sushi" fetchpriority="high">
+  <figcaption><span>From the sushi bar</span><span>Aji Sushi, College Station</span></figcaption>
+ </figure>
+ <div class="hero-side" aria-hidden="true"><span class="dot"></span><span class="vertical">Dine in or take away</span><span class="num">TX</span></div>
+</section>
+
+<section class="quick" aria-label="Location, hours, and phone">
+ <div><span class="label">Find us</span><address><a href="https://www.google.com/maps/search/?api=1&query=Aji+Sushi,+1901+Texas+Ave+S+STE+B,+College+Station,+TX+77840">1901 Texas Ave S, STE B<br>College Station, TX 77840</a></address></div>
+ <div><span class="label">Winter hours</span><p>Tue–Sun<br>11 AM–3 PM<br>5–10 PM<br>Monday closed</p><p class="sub">Through January 14, 2027</p></div>
+ <div><span class="label">Call the restaurant</span><p><a href="tel:+19796961250">(979) 696-1250</a></p><p class="sub">Dine in or take away</p><p><a class="text-link" href="https://www.google.com/maps/dir/?api=1&destination=1901+Texas+Ave+S+STE+B,+College+Station,+TX+77840">Get directions ↗</a></p></div>
+</section>
+
+<section class="section pad gallery" id="gallery" aria-labelledby="gallery-title">
+ <div class="section-head">
+  <p class="index"><span>01</span> Gallery</p>
+  <h2 id="gallery-title">A look at the table.</h2>
+  <p>Sushi rolls, nigiri and sashimi, alongside rice bowls and other dishes from our kitchen.</p>
+ </div>
+ <div class="tiles">
+  <figure class="tile"><div class="media"><img src="assets/hero-rolls.jpg" width="720" height="960" alt="A row of sauced sushi rolls with wasabi on a white plate"></div><figcaption><strong>Rolls</strong><span>Fresh, tempura, baked, and deep fried</span></figcaption></figure>
+  <figure class="tile"><div class="media"><img src="assets/sashimi-rolls.jpg" width="720" height="960" alt="Salmon and tuna nigiri beside maki rolls"></div><figcaption><strong>Nigiri &amp; maki</strong><span>Sashimi also available</span></figcaption></figure>
+  <figure class="tile"><div class="media"><img src="assets/eel-rice-bowl.jpg" width="1200" height="1598" alt="Rice bowl with eel, avocado, cucumber, and other toppings"></div><figcaption><strong>Rice bowls</strong><span>Eel and avocado</span></figcaption></figure>
+  <figure class="tile"><div class="media"><img src="assets/spring-rolls.jpg" width="720" height="960" alt="Fresh spring rolls wrapped in rice paper" style="object-position:center 45%"></div><figcaption><strong>Spring rolls</strong><span>Wrapped in rice paper</span></figcaption></figure>
+ </div>
+</section>
+
+<section class="section pad menu" id="menu" aria-labelledby="menu-title">
+ <div class="section-head">
+  <p class="index"><span>02</span> Menu</p>
+  <h2 id="menu-title">Rolls, nigiri &amp; more.</h2>
+  <p>Choose from a selection of our online menu, or browse the remaining dishes below.</p>
+ </div>
+ <div class="menu-layout">
+  <div class="tabs" role="tablist" aria-label="Menu categories"><button type="button" role="tab" id="tab-rolls" aria-controls="panel-rolls" aria-selected="true" tabindex="0">Rolls &amp; nigiri</button><button type="button" role="tab" id="tab-starters" aria-controls="panel-starters" aria-selected="false" tabindex="-1">Starters &amp; salads</button><button type="button" role="tab" id="tab-bowls" aria-controls="panel-bowls" aria-selected="false" tabindex="-1">Bento &amp; bowls</button><button type="button" role="tab" id="tab-more" aria-controls="panel-more" aria-selected="false" tabindex="-1">Specials &amp; desserts</button></div>
+  <div>
+   <div class="menu-panel" role="tabpanel" id="panel-rolls" aria-labelledby="tab-rolls" tabindex="0" ><div class="menu-groups"><div class="menu-group"><h3>House rolls</h3><ul><li class="dish"><div class="dish-line"><h4>California Roll</h4><span class="price">$3.99</span></div><p>Crab mix &amp; avocado.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Philadelphia Roll<span class="markers" aria-label="contains raw fish">*</span><span class="markers">GF</span></h4><span class="price">$4.99</span></div><p>Salmon, cream cheese, &amp; avocado.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Spicy Tuna Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$4.99</span></div><p>Spicy tuna &amp; cucumber</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Shrimp Tempura Roll</h4><span class="price">$4.99</span></div><p>Shrimp Tempura &amp; cucumber with eel sauce.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Avocado Roll</h4><span class="price">$3.99</span></div><p>Fresh avocado.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Salmon Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$5.50</span></div><p>Fresh salmon (6pcs).</p></li></ul></div><div class="menu-group"><h3>Specialty rolls</h3><ul><li class="dish"><div class="dish-line"><h4>Cherry Blossom Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$11.99</span></div><p>Salmon &amp; avocado inside with tuna &amp; ponzu sauce on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Tiger Roll</h4><span class="price">$9.99</span></div><p>Crab mix &amp; avocado inside with sushi shrimp, avocado, eel sauce &amp; spicy mayo on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Rainbow Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$12.50</span></div><p>Crab mix &amp; avocado inside with assorted fish &amp; avocado on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Aji Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$14.50</span></div><p>Shrimp tempura &amp; cucumber inside with spicy tuna, salmon, eel sauce, spicy mayo, wasabi mayo, &amp; crunch on top wrapped in soy paper.</p></li><li class="dish"><div class="dish-line"><h4>Texas Ave Roll</h4><span class="price">$8.50</span></div><p>Crab mix &amp; avocado inside with chopped shrimp tempura, eel sauce, spicy mayo, cowboy sauce, &amp; crunch on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>A&amp;M Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$11.99</span></div><p>Shrimp tempura &amp; cucumber inside with tuna, escolar, eel sauce, wasabi mayo, &amp; ponzu sauce on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li></ul></div><div class="menu-group wide"><h3>Nigiri &amp; sashimi</h3><p class="group-note">Listed prices for 2 pieces. Yelp lists a $2.00 addition for sashimi; confirm the option when ordering.</p><ul><li class="dish"><div class="dish-line"><h4>Salmon<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$5.99</span></div></li><li class="dish"><div class="dish-line"><h4>Red Snapper<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$5.99</span></div></li><li class="dish"><div class="dish-line"><h4>Yellowtail<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$5.99</span></div></li><li class="dish"><div class="dish-line"><h4>Hawaiian Tuna<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$5.99</span></div></li><li class="dish"><div class="dish-line"><h4>Shrimp</h4><span class="price">$5.99</span></div></li><li class="dish"><div class="dish-line"><h4>Hokkaido Scallop<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$8.99</span></div></li><li class="dish"><div class="dish-line"><h4>Eel</h4><span class="price">$22.50</span></div></li><li class="dish"><div class="dish-line"><h4>Octopus</h4><span class="price">$5.99</span></div></li></ul></div></div></div><div class="menu-panel" role="tabpanel" id="panel-starters" aria-labelledby="tab-starters" tabindex="0" hidden><div class="menu-groups"><div class="menu-group"><h3>Appetizers</h3><ul><li class="dish"><div class="dish-line"><h4>Edamame</h4><span class="price">$3.50</span></div><p>Lightly salted soybeans.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Gyoza (Pot Stickers)</h4><span class="price">$4.99</span></div><p>Chicken dumplings deep fried and topped with eel sauce (6 pcs).</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Crab Balls</h4><span class="price">$3.50</span></div><p>Deep-fried crab mix &amp; cream cheese topped with eel sauce &amp; spicy mayo.</p></li><li class="dish"><div class="dish-line"><h4>Spring Rolls</h4><span class="price">$5.99</span></div><p>Not fried. Pork, chicken, steamed shrimp, or shrimp tempura with vermicelli noodles &amp; lettuce wrapped in rice paper &amp; served with peanut sauce (2 pcs).</p></li><li class="dish"><div class="dish-line"><h4>Miso Soup</h4><span class="price">$1.25</span></div><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Shrimp Tempura Appetizer</h4><span class="price">$8.50</span></div><p>Deep-fried shrimp served with tempura sauce (6 pcs).</p></li></ul></div><div class="menu-group"><h3>Salads &amp; sides</h3><ul><li class="dish"><div class="dish-line"><h4>House Salad</h4><span class="price">$4.50</span></div><p>Iceberg lettuce, mandarin orange, corn, &amp; carrots with soy sauce-based dressing.</p></li><li class="dish"><div class="dish-line"><h4>Seaweed Salad</h4><span class="price">$5.50</span></div><p>Sesame marinated seaweed.</p></li><li class="dish"><div class="dish-line"><h4>Snow Crab Salad</h4><span class="price">$4.50</span></div><p>Crab mix topped with avocado, eel sauce, &amp; spicy mayo.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Sunomono</h4><span class="price">$4.50</span></div><p>Chopped cucumber with ponzu sauce.</p></li><li class="dish"><div class="dish-line"><h4>Steamed Rice</h4><span class="price">$2.50</span></div></li><li class="dish"><div class="dish-line"><h4>Sushi Rice</h4><span class="price">$3.50</span></div></li></ul></div></div></div><div class="menu-panel" role="tabpanel" id="panel-bowls" aria-labelledby="tab-bowls" tabindex="0" hidden><div class="menu-groups"><div class="menu-group"><h3>Bento</h3><ul><li class="dish"><div class="dish-line"><h4>Chicken Teriyaki Bento Bowl</h4><span class="price">$11.99</span></div><p>Each bowl 2 pcs of gyoza, edamame, vegetable, steamed rice, and onions</p></li><li class="dish"><div class="dish-line"><h4>Bulgogi Bento Bowl</h4><span class="price">$14.99</span></div><p>Each bowl includes 2 pcs of gyoza, edamame, steamed rice, onion, and vegetables Korean-style sweet marinated beef</p></li><li class="dish"><div class="dish-line"><h4>Vegetable Tempura Bento</h4><span class="price">$11.99</span></div><p>Each bento includes 4 pcs California roll, 2 pcs of gyoza, edamame, house salad, steamed rice, fruit &amp; miso soup.</p></li><li class="dish"><div class="dish-line"><h4>Sushi Bento<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$20.99</span></div><p>4 pcs nigiri &amp; 7 pcs sashimi. Excludes steamed rice.</p></li></ul></div><div class="menu-group"><h3>Bowls &amp; noodles</h3><ul><li class="dish"><div class="dish-line"><h4>Ahi Tuna Bowl<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$12.50</span></div><p>Spicy tuna, crab mix, cucumber, eel sauce, spicy mayo, &amp; crunch. Served on sushi rice.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Chicken Teriyaki Bowl</h4><span class="price">$10.99</span></div><p>Served with steamed rice &amp; grilled white onions.</p></li><li class="dish"><div class="dish-line"><h4>Tofu Teriyaki Bowl</h4><span class="price">$10.99</span></div><p>Served with steamed rice &amp; grilled white onions.</p></li><li class="dish"><div class="dish-line"><h4>Pork Ramen</h4><span class="price">$12.50</span></div><p>Egg noodles in miso-based broth served with hard-boiled egg &amp; green onions.</p></li><li class="dish"><div class="dish-line"><h4>Chicken Ramen</h4><span class="price">$12.50</span></div><p>Egg noodles in miso-based broth served with hard-boiled egg &amp; green onions.</p></li><li class="dish"><div class="dish-line"><h4>Tempura Udon</h4><span class="price">$10.99</span></div><p>Shrimp tempura. Thick wheat flour noodles in tuna-based broth</p></li></ul></div></div></div><div class="menu-panel" role="tabpanel" id="panel-more" aria-labelledby="tab-more" tabindex="0" hidden><div class="menu-groups"><div class="menu-group"><h3>Nigiri &amp; sashimi specials</h3><ul><li class="dish"><div class="dish-line"><h4>Nigiri Mix</h4><span class="price">$29.99</span></div><p>10 pcs chef’s choice fish on rice including fresh Hawaiian fish.</p></li><li class="dish"><div class="dish-line"><h4>Sashimi Mix</h4><span class="price">$39.99</span></div><p>12 pcs chef’s choice fish without rice including fresh Hawaiian fish.</p></li><li class="dish"><div class="dish-line"><h4>Chirashi</h4><span class="price">$22.50</span></div><p>12pcs assorted fish on top of sushi rice.</p></li><li class="dish"><div class="dish-line"><h4>Salmon Don</h4><span class="price">$22.50</span></div><p>12pcs salmon on top of sushi rice topped with ponzu sauce.</p></li><li class="dish"><div class="dish-line"><h4>Tataki Sushi Combo</h4><span class="price">$15.99</span></div><p>Peppered &amp; seared salmon, escolar, &amp; snapper nigiri with ponzu sauce &amp; house-made salsa (6pcs)</p></li></ul></div><div class="menu-group"><h3>Baked rolls &amp; desserts</h3><ul><li class="dish"><div class="dish-line"><h4>Baked Salmon Roll</h4><span class="price">$13.99</span></div><p>Crab mix, avocado, &amp; cream cheese inside with salmon, masago, eel sauce, &amp; spicy mayo on top.</p></li><li class="dish"><div class="dish-line"><h4>Baked Volcano Roll</h4><span class="price">$13.99</span></div><p>Crab mix &amp; avocado inside with crawfish, masago, eel sauce, &amp; spicy mayo on top.</p></li><li class="dish"><div class="dish-line"><h4>Baked Snow Roll</h4><span class="price">$13.99</span></div><p>Crab mix, avocado, &amp; cream cheese inside with red snapper, eel sauce, &amp; masago on top.</p></li><li class="dish"><div class="dish-line"><h4>Tempura Ice Cream</h4><span class="price">$4.95</span></div><p>Deep fried cake-battered green tea ice cream.</p></li><li class="dish"><div class="dish-line"><h4>Tempura Cheesecake</h4><span class="price">$5.50</span></div><p>Two pieces of New York style cheesecake lightly battered and deep fried with chocolate drizzle.</p></li><li class="dish"><div class="dish-line"><h4>Mochi</h4><span class="price">$4.99</span></div><p>Sweet rice cake around your choice of green tea, mango, or vanilla ice cream.</p></li></ul></div></div></div>
+   <div class="menu-notes">
+    <p>* Contains raw fish. &nbsp; GF = marked gluten free on the online menu.</p>
+    <p>Prices are from Aji Sushi’s ChowNow online menu, checked December 28, 2026. Additional modifiers might be subject to additional charge at pick-up.</p>
+   </div>
+   <details class="full-menu">
+    <summary>Browse the rest of the online menu</summary>
+    <div class="full-menu-inner"><div class="menu-group"><h3>Appetizers</h3><ul><li class="dish"><div class="dish-line"><h4>Spicy Edamame</h4><span class="price">$3.99</span></div><p>Soybeans with sweet and spicy chili sauce.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Fried Eggrolls</h4><span class="price">$5.99</span></div><p>Pork, shrimp, &amp; vegetables rolled &amp; deep-fried. Served with spicy fish sauce (4pcs).</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Soft Shell Crab</h4><span class="price">$7.99</span></div><p>Deep-fried soft-shell crab topped with eel sauce.</p></li><li class="dish"><div class="dish-line"><h4>Calamari Tempura Appetizer</h4><span class="price">$7.50</span></div><p>Deep-fried calamari rings served with sweet &amp; spicy chili sauce (8 pcs).</p></li><li class="dish"><div class="dish-line"><h4>Mixed Tempura Appetizer</h4><span class="price">$7.50</span></div><p>Deep-fried shrimp, kabocha, onion, &amp; bell pepper served with tempura sauce.</p></li><li class="dish"><div class="dish-line"><h4>Vegetable Tempura Appetizer</h4><span class="price">$5.50</span></div><p>Deep-fried kabocha, onion, &amp; bell pepper served with tempura sauce.</p></li><li class="dish"><div class="dish-line"><h4>Kabocha Tempura</h4><span class="price">$5.50</span></div><p>Deep-fried Asian squash served with tempura sauce( 6 pcs).</p></li><li class="dish"><div class="dish-line"><h4>Heart Attack<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$7.50</span></div><p>Jalapeno stuffed with spicy tuna &amp; cream cheese topped with eel sauce, spicy mayo, wasabi mayo, &amp; Sriracha.</p></li><li class="dish"><div class="dish-line"><h4>Agedashi Tofu</h4><span class="price">$4.99</span></div><p>Lightly fried tofu with bonito flakes &amp; tempura sauce.</p></li><li class="dish"><div class="dish-line"><h4>Crabmix Calamari</h4><span class="price">$8.50</span></div><p>Crab mix &amp; fried calamari topped with eel sauce &amp; spicy mayo (8 pcs).</p></li><li class="dish"><div class="dish-line"><h4>Creamy Crab Puff (Wonton)</h4><span class="price">$4.50</span></div><p>Deep-fried crab mix &amp; cream cheese wrapped in wonton paper (4 pcs).</p></li><li class="dish"><div class="dish-line"><h4>Shumai</h4><span class="price">$4.50</span></div><p>Deep-fried shrimp &amp; pork dumplings topped with tempura sauce (4 pcs).</p></li><li class="dish"><div class="dish-line"><h4>Takoyaki</h4><span class="price">$4.50</span></div><p>Deep-fried octopus dumplings with eel sauce and spicy mayo 4 pcs).</p></li><li class="dish"><div class="dish-line"><h4>Loaded Tater Tots</h4><span class="price">$5.50</span></div><p>Tater Tots with crabmix, spicy mayo, eel sauce (15pcs)</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Mozzarella Sticks</h4><span class="price">$3.50</span></div><p>Deep fried mozzarella cheese sticks with sweet &amp; spicy chili sauce (5 pcs)</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>The Aggieland App<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$10.50</span></div><p>Spicy Tuna wrapped with red snapper deep fried with eel sauce, spicy mayo, &amp; green onion on top (3pcs)</p></li></ul></div><div class="menu-group"><h3>Nigiri &amp; Sashimi</h3><ul><li class="dish"><div class="dish-line"><h4>Hawaiian Escolar<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$5.99</span></div></li><li class="dish"><div class="dish-line"><h4>Masago<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$5.99</span></div></li><li class="dish"><div class="dish-line"><h4>Tobiko<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$6.99</span></div></li><li class="dish"><div class="dish-line"><h4>Kani</h4><span class="price">$5.99</span></div></li></ul></div><div class="menu-group"><h3>House Rolls</h3><ul><li class="dish"><div class="dish-line"><h4>Vegetable Tempura Roll</h4><span class="price">$3.99</span></div><p>Fried kabocha &amp; onion, topped with eel sauce (6pcs).</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Kani Roll</h4><span class="price">$4.99</span></div><p>Crabstick, cucumber, &amp; avocado.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Eel Roll</h4><span class="price">$8.99</span></div><p>Eel, cucumber, &amp; eel sauce on top.</p></li><li class="dish"><div class="dish-line"><h4>Vegetable Roll</h4><span class="price">$3.99</span></div><p>Lettuce, cucumber, &amp; avocado.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Salmon Skin Roll</h4><span class="price">$4.99</span></div><p>Fried salmon skin, cucumber, avocado, &amp; eel sauce on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Escolar Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$4.99</span></div><p>Super white tuna (6pcs).</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Cucumber Roll</h4><span class="price">$3.50</span></div><p>Fresh cucumber.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Tuna Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$5.50</span></div><p>Fresh tuna (6pcs).</p></li><li class="dish"><div class="dish-line"><h4>Futomaki Roll</h4><span class="price">$4.99</span></div><p>Tamago, crabmix, &amp; avocado (6 pcs)</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>VIP Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$19.99</span></div><p>Feeling adventurous? Let our chefs make a special roll for you!</p></li><li class="dish"><div class="dish-line"><h4>Yellowtail &amp; Scallion Roll</h4><span class="price">$5.99</span></div><p>Yellowtail and scallion maki style</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li></ul></div><div class="menu-group"><h3>Fresh Rolls</h3><ul><li class="dish"><div class="dish-line"><h4>Crunch Crab Roll</h4><span class="price">$6.99</span></div><p>Crab mix &amp; avocado inside with Kani stick, eel sauce, spicy mayo, cowboy sauce &amp; crunch on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Kamikaze Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$13.50</span></div><p>Spicy tuna &amp; cucumber inside with chopped assorted fish &amp; spicy ponzu on top.</p></li><li class="dish"><div class="dish-line"><h4>Fire Eel Roll</h4><span class="price">$13.99</span></div><p>Spicy tuna &amp; cucumber inside with eel, avocado, eel sauce, spicy mayo, &amp; crunch on top.</p></li><li class="dish"><div class="dish-line"><h4>Alaskan Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$11.99</span></div><p>Crab mix &amp; avocado inside with salmon on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Yummy Eel Roll</h4><span class="price">$13.99</span></div><p>Crab mix &amp; avocado inside with eel, avocado, &amp; eel sauce on top.</p></li><li class="dish"><div class="dish-line"><h4>Jin Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$11.99</span></div><p>Spicy tuna &amp; cucumber inside with salmon &amp; spicy mayo on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Love Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$8.50</span></div><p>Tuna, salmon, escolar, &amp; avocado inside wrapped in soy paper (6pcs).</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Sexy Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$8.99</span></div><p>Tataki (peppered) salmon, crab mix, spicy tuna, &amp; avocado inside with eel sauce, wasabi mayo, &amp; ponzu sauce on top wrapped in soy paper (6pcs).</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Honolulu Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$13.50</span></div><p>Crab mix &amp; avocado inside with tataki (peppered) tuna, eel sauce,&amp; and ponzu sauce on top.</p></li><li class="dish"><div class="dish-line"><h4>Happy Salmon Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$13.50</span></div><p>Salmon, cream cheese, &amp; avocado inside with salmon on top with house-made salsa and ponzu sauce</p></li><li class="dish"><div class="dish-line"><h4>Rock N Roll</h4><span class="price">$13.99</span></div><p>Salmon, cream cheese, &amp; avocado inside with eel &amp; eel sauce on top</p></li><li class="dish"><div class="dish-line"><h4>Tuna-Palooza Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$13.50</span></div><p>Spicy tuna, crabmix inside with tataki (peppered) tuna, &amp; avocado, crunch, eel sauce, and spicy mayo on top</p></li><li class="dish"><div class="dish-line"><h4>Naruto Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$12.50</span></div><p>Salmon, tuna, snapper, &amp; raddish inside with cucumber wrapping outside with ponzu sauce &amp; house-made salsa (6pcs)</p></li><li class="dish"><div class="dish-line"><h4>Crabulous Roll</h4><span class="price">$8.50</span></div><p>Crabmix &amp; avocado wrapped in cucumber with ponzu sauce (6pcs)</p></li><li class="dish"><div class="dish-line"><h4>Sweet N&#x27; Spicy Snapper Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$10.99</span></div><p>Salmon &amp; cucumber inside with seared red snapper on top with sweet &amp; spicy chili sauce</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li></ul></div><div class="menu-group"><h3>A Twist on the Classic</h3><ul><li class="dish"><div class="dish-line"><h4>Ahi Tower<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$15.50</span></div><p>A tower of spicy tuna, crab mix, avocado, &amp; sushi rice with eel sauce &amp; spicy mayo topped with tobiko.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Salmon Tower<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$15.50</span></div><p>A tower of fresh salmon, crab mix, avocado, &amp; sushi rice with eel sauce &amp; spicy mayo topped with masago.</p></li><li class="dish"><div class="dish-line"><h4>Cowboy Burrito<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$13.50</span></div><p>A soy paper burrito with spicy tuna, salmon, crab mix, avocado, &amp; crunch with a side of spicy cowboy sauce.</p></li></ul></div><div class="menu-group"><h3>Tempura Rolls</h3><ul><li class="dish"><div class="dish-line"><h4>White Crab Roll</h4><span class="price">$9.99</span></div><p>Shrimp tempura, cucumber, &amp; cream cheese inside with crab mix, eel sauce, &amp; crunch on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Spider Roll</h4><span class="price">$9.99</span></div><p>Fried soft-shell crab, crab mix, cucumber&amp; avocado inside with eel sauce &amp; spicy mayo on top (6pcs).</p></li><li class="dish"><div class="dish-line"><h4>Red Dragon Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$11.99</span></div><p>Shrimp tempura &amp; cucumber inside with spicy tuna, eel sauce, spicy mayo &amp; crunch on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Spicy Crab Roll</h4><span class="price">$9.99</span></div><p>Shrimp tempura, cucumber, &amp; cream cheese inside with crab mix, eel sauce, spicy mayo, cowboy sauce, &amp; crunch on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Shaggy Dog Roll</h4><span class="price">$9.99</span></div><p>Shrimp tempura &amp; cucumber inside with Kani stick, eel sauce, &amp; spicy mayo on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Caterpillar Roll</h4><span class="price">$10.50</span></div><p>Shrimp tempura &amp; cucumber inside with avocado &amp; eel sauce on top.</p></li><li class="dish"><div class="dish-line"><h4>O Hamachi Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$10.50</span></div><p>Shrimp tempura, cucumber, &amp; jalapeno inside with yellowtail, eel sauce, &amp; ponzu sauce on top.</p></li><li class="dish"><div class="dish-line"><h4>Dragon Roll</h4><span class="price">$13.99</span></div><p>Shrimp tempura, cucumber, and crabmix inside with eel, avocado,&amp; eel sauce on top.</p></li><li class="dish"><div class="dish-line"><h4>Tropical Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$8.50</span></div><p>Salmon, fried mango, crab mix, and avocado inside with mango sauce on top (6 pcs).</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Mamacita Roll</h4><span class="price">$13.50</span></div><p>Fried calamari &amp; cucumber inside with tataki (peppered) salmon, eel sauce, &amp; wasabi mayo on top.</p></li><li class="dish"><div class="dish-line"><h4>Citrus Snapper Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$10.99</span></div><p>Shrimp tempura &amp; cucumber inside with red snapper, eel sauce, ponzu sauce,&amp; citrus slices on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Spicy Salmon Mania Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$13.50</span></div><p>Fried salmon &amp; crab mix inside with salmon, eel sauce, spicy mayo, Sriracha, &amp; crunch on top.</p></li><li class="dish"><div class="dish-line"><h4>Crunch Salmon Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$13.50</span></div><p>Shrimp tempura &amp; cucumber inside with salmon, eel sauce, &amp; crunch on top.</p></li><li class="dish"><div class="dish-line"><h4>Mango Tango Roll</h4><span class="price">$6.99</span></div><p>Fried mango, crab mix, avocado, &amp; cream cheese inside with mango sauce on top wrapped in soy paper (6pcs).</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Calamari Roll</h4><span class="price">$7.99</span></div><p>Fried calamari, crabmix, &amp; avocado inside with eel sauce &amp; spicy mayo on top (6pcs).</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>El Pollo Roll</h4><span class="price">$6.99</span></div><p>Fried chicken, crab mix, avocado, &amp; cream cheese inside with eel sauce &amp; spicy mayo on top (6pcs).</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Fireball Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$9.50</span></div><p>Escolar, shrimp tempura, spicy tuna, and jalapeno inside with Sriracha, and ponzu on top (6 pcs).</p></li><li class="dish"><div class="dish-line"><h4>Dynamite Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$13.50</span></div><p>Shrimp tempura &amp; cucumber inside with tataki (peppered) tuna, eel sauce, &amp; ponzu sauce on top.</p></li><li class="dish"><div class="dish-line"><h4>Popcorn Crawfish Roll</h4><span class="price">$9.50</span></div><p>Crabmix &amp; avocado inside with deep fried crawfish on top with eel sauce &amp; spicy mayo</p></li><li class="dish"><div class="dish-line"><h4>University Drive Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$8.99</span></div><p>Spicy Tuna, cucumber, &amp; cream cheese inside topped with chopped shrimp tempura, crunch, eel sauce, spicy mayo, &amp; cowboy sauce</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Tater Tot Roll</h4><span class="price">$5.99</span></div><p>Tater tots, crabmix, &amp; cream cheese inside with eel sauce &amp; spicy mayo on top (6pcs)</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Buldak Chicken Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$6.99</span></div><p>Fried chicken, spicy tuna, cream cheese, &amp; jalapeno inside with Buldak sauce, eel sauce, spicy mayo, &amp; sriracha on top</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Dancin&#x27; Salmon Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$13.50</span></div><p>Shrimp tempura &amp; cucumber inside with salmon &amp; tuna on top with eel sauce</p></li><li class="dish"><div class="dish-line"><h4>High Roller</h4><span class="price">$5.99</span></div><p>Mozzarella cheese sticks &amp; crabmix inside with eel sauce &amp; spicy mayo on top (6 pcs)</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li></ul></div><div class="menu-group"><h3>Sushi Bowls</h3><ul><li class="dish"><div class="dish-line"><h4>Sake Bowl<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$14.99</span></div><p>Salmon, crabmix, cucumber, seaweed salad, eel sauce, spicy mayo, &amp; crunch. Served on sushi rice.</p></li><li class="dish"><div class="dish-line"><h4>Poke Bowl<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$13.50</span></div><p>A Mix of tuna, salmon, &amp; white fish with crab mix, cucumber, seaweed salad, &amp; ponzu sauce. Served on sushi rice. (No fish substitutions)</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Salmon Ranch Bowl<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$12.99</span></div><p>Tataki (peppered) salmon, crab mix, cucumber, ranch, eel sauce, &amp; crunch. Served on sushi rice.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Unagi Bowl</h4><span class="price">$13.50</span></div><p>4 pcs eel, crabmix, cucumber, eel sauce, &amp; crunch. Served on sushi rice.</p></li><li class="dish"><div class="dish-line"><h4>Spicy Chopped Sashimi Bowl<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$13.50</span></div><p>Tuna, salmon, white fish, crabmix, cucumber, avocado, seaweed salad, &amp; spicy gochujang sauce</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Popcorn Shrimp Bowl</h4><span class="price">$12.50</span></div><p>Chopped shrimp tempura, crabmix, cucumber, eel sauce, spicy mayo, &amp; crunch</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li></ul></div><div class="menu-group"><h3>Deep Fried Rolls</h3><ul><li class="dish"><div class="dish-line"><h4>Monster Roll</h4><span class="price">$7.50</span></div><p>Shrimp tempura, crab mix, avocado, jalapeno, &amp; cream cheese with eel sauce and spicy mayo on top.</p></li><li class="dish"><div class="dish-line"><h4>Big Daddy Roll</h4><span class="price">$6.50</span></div><p>Crabmix, avocado, jalapeno, &amp; cream cheese with eel sauce on top.</p></li><li class="dish"><div class="dish-line"><h4>Tiger Eye Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$7.50</span></div><p>Salmon, jalapeno, &amp; cream cheese topped with eel sauce &amp; wasabi mayo on top.</p></li><li class="dish"><div class="dish-line"><h4>Jalapeno Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$7.50</span></div><p>Spicy tuna, jalapeno, &amp; cream cheese with eel sauce, spicy mayo, wasabi mayo, &amp; Sriracha sauce on top.</p></li><li class="dish"><div class="dish-line"><h4>Cowabunga Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$7.50</span></div><p>Salmon, crabmix, &amp; cream cheese with eel sauce, spicy mayo, crunch, &amp; ranch on top wrapped in soy paper.</p></li><li class="dish"><div class="dish-line"><h4>Louisiana Roll</h4><span class="price">$7.99</span></div><p>Fried crawfish, crab mix, &amp; avocado with eel sauce &amp; spicy mayo on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Vegas Roll</h4><span class="price">$7.99</span></div><p>Eel, crab mix, cream cheese, &amp; avocado with eel sauce, spicy mayo, &amp; crunch on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Godzilla Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$7.99</span></div><p>Spicy tuna inside with masago, eel sauce, &amp; Sriracha on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Golden California Roll</h4><span class="price">$7.99</span></div><p>Crabmix &amp; avocado inside with eel sauce on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Golden Philadelphia Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$7.99</span></div><p>Salmon, avocado, &amp; cream cheese inside with eel sauce on top.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Crazy Roll<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$6.99</span></div><p>Spicy sashimi and cream cheese deep fried and served with eel sauce</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li></ul></div><div class="menu-group"><h3>Kids Meal</h3><ul><li class="dish"><div class="dish-line"><h4>Kids Chicken Teriyaki</h4><span class="price">$6.99</span></div><p>Served with steamed rice. Fried rice not available</p></li><li class="dish"><div class="dish-line"><h4>Kids Grilled Chicken</h4><span class="price">$6.99</span></div><p>Served with steamed rice. Fried rice not available</p></li><li class="dish"><div class="dish-line"><h4>Kids Grilled Pork</h4><span class="price">$7.99</span></div><p>Served with steamed rice. Fried rice not available</p></li></ul></div><div class="menu-group"><h3>Bento Bowls</h3><ul><li class="dish"><div class="dish-line"><h4>Spicy Chicken Teriyaki Bento Bowl</h4><span class="price">$13.99</span></div><p>Each bowl includes 2 pcs of gyoza, edamame, onions, steamed rice, and vegetables</p></li><li class="dish"><div class="dish-line"><h4>Spicy Pork Bento</h4><span class="price">$15.99</span></div><p>Each bento includes 4 pcs California roll, 2 pcs of gyoza, edamame, house salad, steamed rice, fruit &amp; miso soup. Korean Style Spicy Pork</p></li><li class="dish"><div class="dish-line"><h4>Pork Teriyaki Bento Bowl</h4><span class="price">$12.99</span></div><p>Each bento bowl included 2 pcs of gyoza, edamame, steamed rice, vegetables, and onions</p></li><li class="dish"><div class="dish-line"><h4>Shrimp Tempura Teriyaki Bento Bowl</h4><span class="price">$13.99</span></div><p>Each bowl 2 pcs of gyoza, edamame, vegetables, onions, and steamed rice</p></li><li class="dish"><div class="dish-line"><h4>Mixed Tempura Bento</h4><span class="price">$12.99</span></div><p>Each bento includes 4 pcs California roll, 2 pcs of gyoza, edamame, house salad, steamed rice, fruit &amp; miso soup.</p></li><li class="dish"><div class="dish-line"><h4>Calamari Tempura Bento</h4><span class="price">$12.99</span></div><p>Each bento includes 4 pcs California roll, 2 pcs of gyoza, edamame, house salad, steamed rice, fruit &amp; miso soup.</p></li><li class="dish"><div class="dish-line"><h4>Vegan Bento</h4><span class="price">$12.99</span></div><p>Vegetable tempura with 4 pcs lightly fried tofu &amp; 4 pcs cucumber roll.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Heart Attack Bento<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$11.99</span></div><p>Each bento includes 4 pcs California roll, 2 pcs of gyoza, edamame, house salad, steamed rice, fruit &amp; miso soup.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Fried Roll Bento<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$13.99</span></div><p>Half monster roll &amp; half jalapeno roll. Excludes steamed rice.</p></li><li class="dish"><div class="dish-line"><h4>Fried Pork Bento Bowl</h4><span class="price">$13.99</span></div><p>2 pcs gyoza, edamame, vegetables, steamed rice, onions, eel sauce, spicy mayo, and crabmix</p></li><li class="dish"><div class="dish-line"><h4>Fried Chicken Bento Bowl</h4><span class="price">$13.99</span></div><p>2 pcs gyoza, edamame, steamed rice, vegetables, onions, eel sauce, spicy mayo, and crabmix</p></li><li class="dish"><div class="dish-line"><h4>Orange Chicken Bento Bowl</h4><span class="price">$14.99</span></div><p>Korean Style Orange Chicken served with steamed rice, 2 pcs gyoza, broccoli, and edamame</p></li></ul></div><div class="menu-group"><h3>Hot Rice Bowls</h3><ul><li class="dish"><div class="dish-line"><h4>Spicy Chicken Teriyaki Bowl</h4><span class="price">$11.99</span></div><p>Served with steamed rice &amp; grilled white onions.</p></li><li class="dish"><div class="dish-line"><h4>Pork Teriyaki Bowl</h4><span class="price">$12.50</span></div><p>Served with steamed rice &amp; grilled white onions.</p></li><li class="dish"><div class="dish-line"><h4>Shrimp Tempura Teriyaki Bowl</h4><span class="price">$11.99</span></div><p>Served with steamed rice &amp; grilled white onions.</p></li><li class="dish"><div class="dish-line"><h4>Spicy Pork Bowl</h4><span class="price">$12.50</span></div><p>Served with steamed rice &amp; grilled white onions.</p></li><li class="dish"><div class="dish-line"><h4>Bulgogi Bowl</h4><span class="price">$13.99</span></div><p>Served with steamed rice &amp; grilled white onions.</p></li><li class="dish"><div class="dish-line"><h4>Fried Chicken Bowl</h4><span class="price">$12.99</span></div><p>Fried chicken, crab mix, eel sauce &amp; spicy mayo. Served with steamed rice.</p></li><li class="dish"><div class="dish-line"><h4>Fried Pork Bowl</h4><span class="price">$12.50</span></div><p>Fried pork, crab mix, eel sauce, &amp; spicy mayo. Served with steamed rice.</p></li><li class="dish"><div class="dish-line"><h4>Orange Chicken</h4><span class="price">$13.99</span></div><p>Korean Style Orange Chicken with steamed rice</p></li></ul></div><div class="menu-group"><h3>Vermicelli</h3><ul><li class="dish"><div class="dish-line"><h4>Grilled Chicken Vermicelli</h4><span class="price">$10.99</span></div><p>Rice noodles, lettuce, cucumber, &amp; spicy fish sauce.</p></li><li class="dish"><div class="dish-line"><h4>Spicy Pork Vermicelli</h4><span class="price">$12.99</span></div><p>Rice noodles, lettuce, cucumber, &amp; spicy fish sauce.</p></li><li class="dish"><div class="dish-line"><h4>Bulgogi Vermicelli</h4><span class="price">$12.99</span></div><p>Rice noodles, lettuce, cucumber, &amp; spicy fish sauce.</p></li><li class="dish"><div class="dish-line"><h4>Grilled Pork &amp; Eggroll Vermicelli</h4><span class="price">$10.99</span></div><p>Rice noodles, lettuce, cucumber, &amp; spicy fish sauce.</p></li></ul></div><div class="menu-group"><h3>Stir-Fried Noodles</h3><ul><li class="dish"><div class="dish-line"><h4>Yakiudon</h4><span class="price">$10.50</span></div><p>Thick wheat flour noodles. Served in sweet hickory sauce &amp; onions.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li><li class="dish"><div class="dish-line"><h4>Yakisoba</h4><span class="price">$10.50</span></div><p>Thin buckwheat flour noodles. Served in sweet hickory sauce &amp; onions.</p><div class="tag-line"><span class="tag">Happy Hour</span></div></li></ul></div><div class="menu-group"><h3>Udon Soup</h3><ul><li class="dish"><div class="dish-line"><h4>Chicken Udon</h4><span class="price">$10.99</span></div><p>Thick wheat flour noodles in tuna-based broth</p></li><li class="dish"><div class="dish-line"><h4>Curry Udon</h4><span class="price">$10.99</span></div><p>Chicken or pork. Thick wheat flour noodles in tuna-based broth</p></li><li class="dish"><div class="dish-line"><h4>Combination Udon</h4><span class="price">$11.99</span></div><p>Shrimp tempura &amp; chicken. Thick wheat flour noodles in tuna-based broth</p></li></ul></div><div class="menu-group"><h3>Korean Style Ramen</h3><ul><li class="dish"><div class="dish-line"><h4>Spicy Korean Style Ramen</h4><span class="price">$9.50</span></div><p>Egg, 1 pc gyoza, spicy Korean-style broth, white onion, green onion.</p></li></ul></div><div class="menu-group"><h3>Fried Rice</h3><ul><li class="dish"><div class="dish-line"><h4>Vegetable Fried Rice</h4><span class="price">$9.99</span></div><p>Mixed vegetables, egg, &amp; onions.</p></li><li class="dish"><div class="dish-line"><h4>Chicken Fried Rice</h4><span class="price">$10.99</span></div><p>Chicken, egg, &amp; onions.</p></li><li class="dish"><div class="dish-line"><h4>Shrimp Fried Rice</h4><span class="price">$11.99</span></div><p>Shrimp, egg, &amp; onions.</p></li><li class="dish"><div class="dish-line"><h4>Chef&#x27;s Special Fried Rice</h4><span class="price">$12.50</span></div><p>Chicken, shrimp, egg, &amp; onions.</p></li></ul></div><div class="menu-group"><h3>Hoedeobap</h3><ul><li class="dish"><div class="dish-line"><h4>Hoedeobap<span class="markers" aria-label="contains raw fish">*</span></h4><span class="price">$22.50</span></div><p>Mixed greens, carrots, steamed rice, white radish, masago, &amp; assorted sashimi on top with spicy gochujang sauce on the side.</p></li></ul></div><div class="menu-group"><h3>Non-Alcoholic Drinks</h3><ul><li class="dish"><div class="dish-line"><h4>Soda</h4><span class="price">$2.99</span></div></li><li class="dish"><div class="dish-line"><h4>Iced Tea</h4><span class="price">$2.75</span></div></li><li class="dish"><div class="dish-line"><h4>Tokyo Drift</h4><span class="price">$3.99</span></div></li><li class="dish"><div class="dish-line"><h4>Shirley Temple</h4><span class="price">$3.99</span></div></li><li class="dish"><div class="dish-line"><h4>Thai Tea</h4><span class="price">$5.50</span></div></li><li class="dish"><div class="dish-line"><h4>Arnold Palmer</h4><span class="price">$2.99</span></div><p>Half unsweet tea, half lemonade.</p></li><li class="dish"><div class="dish-line"><h4>Orange Juice</h4><span class="price">$2.75</span></div><p>Orange juice</p></li><li class="dish"><div class="dish-line"><h4>Monster Energy Drink</h4><span class="price">$2.95</span></div><p>Lo-Carb.</p></li><li class="dish"><div class="dish-line"><h4>Topochico</h4><span class="price">$2.25</span></div><p>Per bottle.</p></li><li class="dish"><div class="dish-line"><h4>Root Beer (Bottle)</h4><span class="price">$2.25</span></div><p>Barqs Root Beer 20oz</p></li><li class="dish"><div class="dish-line"><h4>Diet Dr. Pepper (Bottle)</h4><span class="price">$2.25</span></div><p>16 oz</p></li></ul></div></div>
+   </details>
+   <div class="menu-footer">
+    <a class="btn primary" href="https://order.chownow.com/order/24014/locations/35247">Order online <span aria-hidden="true">↗</span></a>
+    <a class="text-link" href="tel:+19796961250">Questions about the menu? Call (979) 696-1250</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="happy" id="happy-hour" aria-labelledby="happy-title">
+ <div class="happy-copy">
+  <p class="index"><span>03</span> Happy Hour</p>
+  <h2 id="happy-title">Happy hour<br>selections.</h2>
+  <p>These dishes are listed as Happy Hour items on our online menu. Call to confirm when these prices are available.</p>
+ </div>
+ <ul class="happy-list"><li class="happy-row"><div><strong>Miso Soup</strong><small>Appetizers</small></div><span class="price">$1.25</span></li><li class="happy-row"><div><strong>California Roll</strong><small>Crab mix &amp; avocado.</small></div><span class="price">$3.99</span></li><li class="happy-row"><div><strong>Philadelphia Roll</strong><small>Salmon, cream cheese, &amp; avocado. *</small></div><span class="price">$4.99</span></li><li class="happy-row"><div><strong>Gyoza (Pot Stickers)</strong><small>Chicken dumplings deep fried and topped with eel sauce (6 pcs).</small></div><span class="price">$4.99</span></li><li class="happy-row"><div><strong>Edamame</strong><small>Lightly salted soybeans.</small></div><span class="price">$3.50</span></li><li class="happy-row"><div><strong>Texas Ave Roll</strong><small>Crab mix &amp; avocado inside with chopped shrimp tempura, eel sauce, spicy mayo, cowboy sauce, &amp; crunch on top.</small></div><span class="price">$8.50</span></li></ul>
+</section>
+
+<section class="section pad about" id="about" aria-labelledby="about-title">
+ <figure class="about-photo"><img src="assets/bento.jpg" width="708" height="1024" alt="A bento tray with sushi rolls, dumplings, and edamame"></figure>
+ <div class="about-copy">
+  <p class="index"><span>04</span> About</p>
+  <h2 id="about-title">Aji Sushi in<br>College Station.</h2>
+  <p class="about-statement">Aji Sushi is a locally Aggie owned and operated sushi restaurant.</p>
+  <p>The menu brings together sushi fusion — Fresh Rolls, Tempura Rolls, Deep Fried Rolls, Nigiri and Sashimi — with appetizers, bento bowls, and noodles.</p>
+  <a class="text-link" href="https://www.facebook.com/ajisushicstx">See updates on Facebook ↗</a>
+ </div>
+</section>
+
+<section class="section pad visit" id="visit" aria-labelledby="visit-title">
+ <div class="section-head">
+  <p class="index"><span>05</span> Visit</p>
+  <h2 id="visit-title">Hours &amp; location.</h2>
+  <p>Near the intersection of Texas Ave S and George Bush Dr E in College Station.</p>
+ </div>
+ <div class="visit-grid">
+  <div class="visit-block visit-hours">
+   <h3>Current winter hours</h3>
+   <table>
+    <caption>December 13, 2026 – January 14, 2027</caption>
+    <tbody>
+     <tr><th scope="row">Monday</th><td>Closed</td></tr>
+     <tr><th scope="row">Tuesday – Sunday</th><td>11:00 AM – 3:00 PM<br>5:00 PM – 10:00 PM</td></tr>
+    </tbody>
+   </table>
+   <div class="notice"><strong>Christmas closure for online ordering</strong>ChowNow lists online ordering as closed from December 24, 2026 at 10:00 PM until December 29, 2026 at 11:00 AM.</div>
+   <h3 style="margin-top:32px">Regular hours</h3>
+   <table>
+    <tbody>
+     <tr><th scope="row">Monday</th><td>Closed</td></tr>
+     <tr><th scope="row">Tuesday – Sunday</th><td>11:00 AM – 10:00 PM</td></tr>
+    </tbody>
+   </table>
+   <h3 style="margin-top:32px">Online ordering hours</h3>
+   <table>
+    <caption>ChowNow pickup and delivery</caption>
+    <tbody>
+     <tr><th scope="row">Monday</th><td>Closed</td></tr>
+     <tr><th scope="row">Tuesday</th><td>12:00 PM – 2:30 PM<br>5:15 PM – 9:30 PM</td></tr>
+     <tr><th scope="row">Wednesday – Sunday</th><td>11:00 AM – 2:30 PM<br>5:15 PM – 9:30 PM</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <div class="visit-block visit-contact">
+   <h3>Visit or call us</h3>
+   <address>1901 Texas Ave S, STE B<br>College Station, TX 77840</address>
+   <a class="contact" href="tel:+19796961250">(979) 696-1250</a>
+   <a class="contact" href="mailto:ajisushicstat@gmail.com">ajisushicstat@gmail.com</a>
+   <div class="order-grid">
+    <a href="https://order.chownow.com/order/24014/locations/35247?mode=pickup">Pickup order ↗</a>
+    <a href="https://order.chownow.com/order/24014/locations/35247?mode=delivery">Delivery order ↗</a>
+   </div>
+   <div class="actions secondary-row" style="display:grid;grid-template-columns:1fr 1fr">
+    <a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=1901+Texas+Ave+S+STE+B,+College+Station,+TX+77840">Get directions</a>
+    <a class="btn secondary" href="https://www.google.com/maps/search/?api=1&query=Aji+Sushi,+1901+Texas+Ave+S+STE+B,+College+Station,+TX+77840">Open map</a>
+   </div>
+  </div>
+  <div class="map">
+   <iframe title="Map of Aji Sushi, College Station" src="https://www.google.com/maps?q=1901+Texas+Ave+S+STE+B,+College+Station,+TX+77840&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+   <p class="map-attr"><a href="https://www.google.com/maps/search/?api=1&amp;query=Aji+Sushi,+1901+Texas+Ave+S+STE+B,+College+Station,+TX+77840">Open in Google Maps</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=1901+Texas+Ave+S+STE+B,+College+Station,+TX+77840">Get directions</a></p>
+  </div>
+ </div>
+</section>
+</main>
+<footer class="footer">
+ <div class="footer-brand"><a href="#top" aria-label="Aji Sushi, home"><img class="footer-logo" src="assets/aji-logo.png" width="470" height="116" alt="Aji Sushi"></a><p class="footer-name">Aji Sushi</p><p>1901 Texas Ave S, STE B, College Station, TX 77840<br><a href="tel:+19796961250">(979) 696-1250</a></p></div>
+ <nav class="footer-links" aria-label="Footer"><a href="#menu">Menu</a><a href="#visit">Location</a><a href="https://www.facebook.com/ajisushicstx">Facebook</a><a href="https://order.chownow.com/order/24014/locations/35247">Order online</a></nav>
+ <div class="footer-bottom"><p>© 2026 Aji Sushi.</p><p>Mockup — content pending owner review</p></div>
+</footer>
+</div>
+<script>
+const tabs=[...document.querySelectorAll('[role="tab"]')];
+function select(t,focus=false){
+ tabs.forEach(b=>{
+  const on=b===t;
+  b.setAttribute('aria-selected',String(on));
+  b.tabIndex=on?0:-1;
+  document.getElementById(b.getAttribute('aria-controls')).hidden=!on;
+ });
+ if(focus)t.focus();
+}
+function orientation(){
+ document.querySelector('[role="tablist"]').setAttribute('aria-orientation',matchMedia('(min-width:1100px)').matches?'vertical':'horizontal');
+}
+orientation();addEventListener('resize',orientation);
+tabs.forEach((t,i)=>{
+ t.addEventListener('click',()=>select(t));
+ t.addEventListener('keydown',e=>{
+  let n=null;
+  if(e.key==='ArrowRight'||e.key==='ArrowDown')n=(i+1)%tabs.length;
+  if(e.key==='ArrowLeft'||e.key==='ArrowUp')n=(i-1+tabs.length)%tabs.length;
+  if(e.key==='Home')n=0;
+  if(e.key==='End')n=tabs.length-1;
+  if(n!==null){e.preventDefault();select(tabs[n],true);}
+ });
+});
+</script>
+</body>
+</html>
